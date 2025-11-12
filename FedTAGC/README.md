@@ -1,7 +1,6 @@
 # FedTAGC: Federated Task-Aware Gradient Conflict Mitigation
 
-Official PyTorch implementation of **"Task-Aware Multi-Objective Gradient Conflict Mitigation for Fair Federated Learning"** submitted to *Future Generation Computer Systems (Elsevier)*.
-
+Experiment: PyTorch implementation of **"Task-Aware Multi-Objective Gradient Conflict Mitigation for Fair Federated Learning"**,
 ## 📋 Overview
 
 FedTAGC addresses gradient conflicts and fairness disparities in federated learning through:
@@ -12,7 +11,7 @@ FedTAGC addresses gradient conflicts and fairness disparities in federated learn
 
 ## 🚀 Key Features
 
-- ✅ **Complete implementation** of FedTAGC and 5 baseline algorithms
+- ✅ FedTAGC and 5 baseline algorithms
 - ✅ **Reproducible experiments** with fixed seeds and deterministic operations
 - ✅ **Comprehensive metrics** including fairness, convergence, and conflict analysis
 - ✅ **TensorBoard integration** for real-time monitoring
@@ -27,5 +26,4 @@ FedTAGC addresses gradient conflicts and fairness disparities in federated learn
 - PyTorch 2.0+
 - CUDA 11.8+ (recommended for GPU acceleration)
 
-### Setup
 
