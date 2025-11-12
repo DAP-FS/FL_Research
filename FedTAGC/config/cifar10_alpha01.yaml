@@ -1,0 +1,51 @@
+# FedTAGC Configuration for CIFAR-10 with severe non-IID (alpha=0.1)
+
+# Experiment Settings
+exp_name: "fedtagc_cifar10_severe_noniid"
+seed: 42
+device: "cuda"
+gpu_id: 0
+
+# Dataset Settings
+dataset: "cifar10"
+data_dir: "./data"
+num_classes: 10
+
+# Non-IID Settings
+partition: "dirichlet"
+alpha: 0.1  # Severe non-IID
+min_samples: 10
+
+# Federated Learning Settings
+num_clients: 20
+num_selected: 10
+num_rounds: 200
+local_epochs: 5
+local_bs: 32
+
+# Model Settings
+model: "resnet18"
+
+# Optimizer Settings
+lr: 0.01
+momentum: 0.9
+weight_decay: 0.0001
+lr_decay: 0.998
+
+# Algorithm Settings
+algorithm: "fedtagc"
+
+# FedTAGC Hyperparameters
+alpha1: 1.0        # Loss weight coefficient
+alpha2: 0.5        # Conflict weight coefficient
+beta_ema: 0.9      # EMA coefficient for conflict tracking
+tau: 0.3           # Conflict threshold for projection
+lambda_min: 0.01   # Minimum aggregation weight
+
+# Logging Settings
+log_dir: "./logs"
+save_dir: "./checkpoints"
+log_interval: 10
+save_model: true
+tensorboard: true
+

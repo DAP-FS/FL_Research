@@ -1,0 +1,42 @@
+# FedTAGC Configuration for CIFAR-10 with moderate non-IID (alpha=0.3)
+
+exp_name: "fedtagc_cifar10_moderate_noniid"
+seed: 42
+device: "cuda"
+gpu_id: 0
+
+dataset: "cifar10"
+data_dir: "./data"
+num_classes: 10
+
+partition: "dirichlet"
+alpha: 0.3  # Moderate non-IID
+min_samples: 10
+
+num_clients: 20
+num_selected: 10
+num_rounds: 200
+local_epochs: 5
+local_bs: 32
+
+model: "resnet18"
+
+lr: 0.01
+momentum: 0.9
+weight_decay: 0.0001
+lr_decay: 0.998
+
+algorithm: "fedtagc"
+
+alpha1: 1.0
+alpha2: 0.5
+beta_ema: 0.9
+tau: 0.3
+lambda_min: 0.01
+
+log_dir: "./logs"
+save_dir: "./checkpoints"
+log_interval: 10
+save_model: true
+tensorboard: true
+

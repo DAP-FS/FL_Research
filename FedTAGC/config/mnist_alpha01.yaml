@@ -1,0 +1,42 @@
+# FedTAGC Configuration for MNIST with severe non-IID (alpha=0.1)
+
+exp_name: "fedtagc_mnist_severe_noniid"
+seed: 42
+device: "cuda"
+gpu_id: 0
+
+dataset: "mnist"
+data_dir: "./data"
+num_classes: 10
+
+partition: "dirichlet"
+alpha: 0.1
+min_samples: 10
+
+num_clients: 20
+num_selected: 10
+num_rounds: 150  # MNIST converges faster
+local_epochs: 5
+local_bs: 32
+
+model: "cnn"
+
+lr: 0.01
+momentum: 0.9
+weight_decay: 0.0001
+lr_decay: 0.998
+
+algorithm: "fedtagc"
+
+alpha1: 1.0
+alpha2: 0.5
+beta_ema: 0.9
+tau: 0.3
+lambda_min: 0.01
+
+log_dir: "./logs"
+save_dir: "./checkpoints"
+log_interval: 10
+save_model: true
+tensorboard: true
+

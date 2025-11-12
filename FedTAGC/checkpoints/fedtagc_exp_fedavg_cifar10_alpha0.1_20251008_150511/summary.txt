@@ -1,0 +1,11 @@
+Experiment: fedtagc_exp_fedavg_cifar10_alpha0.1_20251008_150511
+Algorithm: fedavg
+Dataset: cifar10
+Alpha: 0.1
+Seed: 42
+Training Time: 7:08:00.473439
+
+Final Global Accuracy: 10.00%
+Final Worst-Client Accuracy: 10.00%
+Final Variance: 0.0000
+Convergence Round: 1

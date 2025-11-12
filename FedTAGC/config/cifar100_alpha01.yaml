@@ -1,0 +1,42 @@
+# FedTAGC Configuration for CIFAR-100 with severe non-IID (alpha=0.1)
+
+exp_name: "fedtagc_cifar100_severe_noniid"
+seed: 42
+device: "cuda"
+gpu_id: 0
+
+dataset: "cifar100"
+data_dir: "./data"
+num_classes: 100
+
+partition: "dirichlet"
+alpha: 0.1  # Severe non-IID
+min_samples: 5  # Fewer samples per class due to 100 classes
+
+num_clients: 20
+num_selected: 10
+num_rounds: 300  # More rounds for harder dataset
+local_epochs: 5
+local_bs: 32
+
+model: "resnet18"
+
+lr: 0.01
+momentum: 0.9
+weight_decay: 0.0005  # Slightly higher weight decay
+lr_decay: 0.998
+
+algorithm: "fedtagc"
+
+alpha1: 1.0
+alpha2: 0.5
+beta_ema: 0.9
+tau: 0.3
+lambda_min: 0.01
+
+log_dir: "./logs"
+save_dir: "./checkpoints"
+log_interval: 10
+save_model: true
+tensorboard: true
+
